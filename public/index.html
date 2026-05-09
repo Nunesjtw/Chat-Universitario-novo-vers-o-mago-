@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mago Rango - Conselheiro Místico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- Partículas de brasa -->
+  <div class="ember-container" id="embers"></div>
+  
+  <!-- Névoa -->
+  <div class="fog-container">
+    <div class="fog fog-1"></div>
+    <div class="fog fog-2"></div>
+    <div class="fog fog-3"></div>
+  </div>
+
+  <!-- Container principal -->
+  <main class="main-container">
+    <div class="chat-container">
+      <!-- Header -->
+      <header class="chat-header">
+        <div class="wizard-avatar">
+          <svg viewBox="0 0 100 100" class="wizard-svg">
+            <!-- Chapéu -->
+            <polygon points="50,5 20,45 80,45" fill="#1a1a2e"/>
+            <polygon points="50,5 20,45 80,45" fill="url(#hatGradient)" opacity="0.5"/>
+            <ellipse cx="50" cy="45" rx="35" ry="8" fill="#2d2d44"/>
+            <!-- Estrela no chapéu -->
+            <polygon points="50,20 52,26 58,26 53,30 55,36 50,32 45,36 47,30 42,26 48,26" fill="#d4af37" class="star-glow"/>
+            <!-- Rosto -->
+            <ellipse cx="50" cy="62" rx="22" ry="20" fill="#e8d5b7"/>
+            <!-- Olhos -->
+            <ellipse cx="42" cy="58" rx="4" ry="5" fill="#1a1a2e"/>
+            <ellipse cx="58" cy="58" rx="4" ry="5" fill="#1a1a2e"/>
+            <circle cx="43" cy="57" r="1.5" fill="#6366f1"/>
+            <circle cx="59" cy="57" r="1.5" fill="#6366f1"/>
+            <!-- Sobrancelhas -->
+            <path d="M36,52 Q42,48 48,52" stroke="#8b7355" stroke-width="2" fill="none"/>
+            <path d="M52,52 Q58,48 64,52" stroke="#8b7355" stroke-width="2" fill="none"/>
+            <!-- Nariz -->
+            <path d="M50,60 Q52,65 50,68" stroke="#c4a882" stroke-width="2" fill="none"/>
+            <!-- Barba -->
+            <path d="M28,65 Q35,75 50,85 Q65,75 72,65" fill="#c0c0c0"/>
+            <path d="M32,68 Q40,78 50,82 Q60,78 68,68" fill="#d8d8d8"/>
+            <defs>
+              <linearGradient id="hatGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#4a1a6b"/>
+                <stop offset="100%" style="stop-color:#1a1a2e"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="online-indicator"></span>
+        </div>
+        <div class="header-info">
+          <h1 class="wizard-name">Mago Rango</h1>
+          <p class="wizard-title">Conselheiro Místico</p>
+        </div>
+      </header>
+
+      <!-- Mensagens -->
+      <div class="messages-container" id="messages">
+        <!-- Mensagens serão inseridas aqui -->
+      </div>
+
+      <!-- Input -->
+      <form class="input-container" id="chatForm">
+        <input 
+          type="text" 
+          id="messageInput" 
+          placeholder="Escreva sua mensagem..."
+          autocomplete="off"
+        >
+        <button type="submit" id="sendButton">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <script src="/js/chat.js"></script>
+</body>
+</html>
